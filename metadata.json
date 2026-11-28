@@ -1,0 +1,6 @@
+{
+  "name": "ReplyAI.ly — حجز وشراء النطاق",
+  "description": "واجهة حجز وطلب شراء النطاق المميز ReplyAI.ly بالدينار الليبي مع الدفع لاحقاً عبر التحويل المصرفي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
